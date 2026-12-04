@@ -14,6 +14,21 @@
       },
       "packageUrl": "https://github.com/AutoByteus/autobyteus-proofline/releases/download/v0.2.0/proofline-0.2.0.tar.gz",
       "sha256": "e0865d616f255f16d0985e378c9d7e043135c9161a011cc0ecf0a74b8e3641a9"
+    },
+    {
+      "id": "autobyteus/lead-radar",
+      "name": "Lead Radar",
+      "description": "Finds public posts from people who need a product, scores them as sales leads and drafts replies for you to approve. Nothing is posted or sent.",
+      "publisher": "AutoByteus",
+      "version": "1.0.0",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzRGNDZFNSIvPgogIDxnIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj4KICAgIDxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjQwIiBvcGFjaXR5PSIuNDUiLz4KICAgIDxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjIyIiBvcGFjaXR5PSIuNzUiLz4KICAgIDxwYXRoIGQ9Ik02NCA2NCA5NiAzMiIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI3IiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K",
+      "requires": {
+        "manifestVersion": "5",
+        "frontendSdkContractVersion": "6",
+        "backendDefinitionContractVersion": "7"
+      },
+      "packageUrl": "https://github.com/AutoByteus/autobyteus-lead-radar/releases/download/v1.0.0/lead-radar-1.0.0.tar.gz",
+      "sha256": "60ec76dc59b302626800f9820a026cc208a8e942b6aee4a7cbc3fc9bfe4ea01a"
     }
   ]
 }
