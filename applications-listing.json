@@ -5,30 +5,30 @@
       "name": "Proofline",
       "description": "Drug-target diligence in a minute. An agent researches UniProt, Open Targets, PubMed and ClinicalTrials.gov and writes a dossier in which every claim carries a quote, checked against its source. A research aid, not medical advice.",
       "publisher": "AutoByteus",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzBmNzY2ZSIvPjxwYXRoIGQ9Ik04LjUgMTYuOGw0LjkgNC45IDEwLjEtMTEuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==",
       "requires": {
         "manifestVersion": "5",
         "frontendSdkContractVersion": "6",
         "backendDefinitionContractVersion": "7"
       },
-      "packageUrl": "https://github.com/AutoByteus/autobyteus-proofline/releases/download/v0.2.1/proofline-0.2.1.tar.gz",
-      "sha256": "ab9ec810a2955537eac597694bc427ed4556c632b5c65e0fa71797570536a9fd"
+      "packageUrl": "https://github.com/AutoByteus/autobyteus-proofline/releases/download/v0.2.2/proofline-0.2.2.tar.gz",
+      "sha256": "3c0d112362485c711fe4aa99a6bde181031a47966bf1bb5d574b42dcfa3b28c5"
     },
     {
       "id": "autobyteus/lead-radar",
       "name": "Lead Radar",
       "description": "Finds public posts from people who need a product, scores them as sales leads and drafts replies for you to approve. Nothing is posted or sent.",
       "publisher": "AutoByteus",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzRGNDZFNSIvPgogIDxnIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj4KICAgIDxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjQwIiBvcGFjaXR5PSIuNDUiLz4KICAgIDxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjIyIiBvcGFjaXR5PSIuNzUiLz4KICAgIDxwYXRoIGQ9Ik02NCA2NCA5NiAzMiIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI3IiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K",
       "requires": {
         "manifestVersion": "5",
         "frontendSdkContractVersion": "6",
         "backendDefinitionContractVersion": "7"
       },
-      "packageUrl": "https://github.com/AutoByteus/autobyteus-lead-radar/releases/download/v1.0.0/lead-radar-1.0.0.tar.gz",
-      "sha256": "60ec76dc59b302626800f9820a026cc208a8e942b6aee4a7cbc3fc9bfe4ea01a"
+      "packageUrl": "https://github.com/AutoByteus/autobyteus-lead-radar/releases/download/v1.0.1/lead-radar-1.0.1.tar.gz",
+      "sha256": "a5277567ac46f096d391d4480e758849a62772f6d7d29d33ac860a8ee60640d5"
     }
   ]
 }
