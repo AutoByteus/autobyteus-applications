@@ -34,6 +34,9 @@ export const entryFieldProblems = entry => {
   const problems = [];
   if (!text(entry.id) || !LISTING_ID.test(entry.id)) problems.push('its id is not <publisher>/<application> (lowercase letters, digits and dashes)');
   for (const field of ['name', 'description', 'publisher']) if (!text(entry[field])) problems.push(`its ${field} is missing`);
+  if (entry.minimumAutoByteus !== undefined && (!text(entry.minimumAutoByteus) || !/^\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?$/.test(entry.minimumAutoByteus))) {
+    problems.push('its minimumAutoByteus must be a version such as 1.5.16 or 1.5.16-beta.9');
+  }
   if (!text(entry.version) || !VERSION.test(entry.version)) problems.push('its version is not x.y.z');
   if (!text(entry.icon) || entry.icon.length > ICON_MAX_LENGTH || !ICON.test(entry.icon)) problems.push(`its icon is not a base64 png, svg, webp or jpeg data URL of at most ${ICON_MAX_LENGTH} characters`);
   if (!isRecord(entry.requires) || Object.values(entry.requires).some(value => typeof value !== 'string')) problems.push('its requires is not a map of text');
