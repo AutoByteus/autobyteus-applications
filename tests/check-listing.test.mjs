@@ -50,6 +50,19 @@ test('a listing without an applications array is refused', async () => {
   assert.match((await checkListing({}, async () => Buffer.alloc(0))).problems[0], /no "applications" array/);
 });
 
+test('minimumAutoByteus is an optional release label, not a requirement', () => {
+  const entry = entryFor(Buffer.from('test'));
+  assert.deepEqual(entryFieldProblems(entry), []);
+  for (const minimumAutoByteus of ['1.5.16', '1.5.16-beta.9']) {
+    assert.deepEqual(entryFieldProblems({ ...entry, minimumAutoByteus }), []);
+  }
+  for (const minimumAutoByteus of [null, 7, ['1.5.16'], '', '1.5', 'v1.5.16', '1.5.16+', '1.5.16-']) {
+    const problems = entryFieldProblems({ ...entry, minimumAutoByteus });
+    assert.equal(problems.length, 1);
+    assert.match(problems[0], /minimumAutoByteus/);
+  }
+});
+
 test('the entry fields are the ones the node reads', () => {
   const bytes = Buffer.from('x');
   const fields = overrides => entryFieldProblems(entryFor(bytes, overrides)).join(' | ');

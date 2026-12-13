@@ -5,15 +5,16 @@
       "name": "Proofline",
       "description": "Drug-target diligence in a minute. An agent researches UniProt, Open Targets, PubMed and ClinicalTrials.gov and writes a dossier in which every claim carries a quote, checked against its source. A research aid, not medical advice.",
       "publisher": "AutoByteus",
-      "version": "0.2.2",
+      "version": "0.3.0",
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzBmNzY2ZSIvPjxwYXRoIGQ9Ik04LjUgMTYuOGw0LjkgNC45IDEwLjEtMTEuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==",
       "requires": {
         "manifestVersion": "5",
-        "frontendSdkContractVersion": "6",
+        "frontendSdkContractVersion": "7",
         "backendDefinitionContractVersion": "7"
       },
-      "packageUrl": "https://github.com/AutoByteus/autobyteus-proofline/releases/download/v0.2.2/proofline-0.2.2.tar.gz",
-      "sha256": "3c0d112362485c711fe4aa99a6bde181031a47966bf1bb5d574b42dcfa3b28c5"
+      "packageUrl": "https://github.com/AutoByteus/autobyteus-proofline/releases/download/v0.3.0/proofline-0.3.0.tar.gz",
+      "sha256": "589c9d55718f6cce45959241364bd43a8d65d44dfcc6103d9200ff189f8c9833",
+      "minimumAutoByteus": "1.5.16-beta.9"
     },
     {
       "id": "autobyteus/lead-radar",
@@ -28,7 +29,8 @@
         "backendDefinitionContractVersion": "7"
       },
       "packageUrl": "https://github.com/AutoByteus/autobyteus-lead-radar/releases/download/v1.2.0/lead-radar-1.2.0.tar.gz",
-      "sha256": "86bbff46a2ef0d50c7f4de1c97fb84bc165fb03070839f604ae26b44086419ea"
+      "sha256": "86bbff46a2ef0d50c7f4de1c97fb84bc165fb03070839f604ae26b44086419ea",
+      "minimumAutoByteus": "1.5.16-beta.9"
     }
   ]
 }
