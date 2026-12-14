@@ -1,24 +1,46 @@
 # AutoByteus applications
 
-The signed list of applications that AutoByteus offers in **Settings → Applications**, and the checks that stand
-between a pull request and that list. This repository holds no application code: each application is released from its
-publisher's own repository, and this list points to the released file.
+The signed list of applications that AutoByteus offers on its **Applications** page and that
+[autobyteus.com/apps](https://autobyteus.com/apps/) shows, and the checks that stand between a pull request and that
+list. This repository holds no application code: each application is released from its publisher's own repository,
+and this list points to the released file.
 
 ## How an application gets into the list
 
-1. **Release the package file.** Build the application with the devkit (`autobyteus-app pack`) and pack its importable
-   package: `tar -C dist/importable-package -czf <application-id>-<version>.tar.gz .`
-   Publish the `.tar.gz` where AutoByteus can download it without signing in, for example as a release asset of your
-   own repository.
-2. **Open a pull request** that adds an entry to `applications-listing.json` (the entry is described below). Compute
-   `sha256` from the released file: `shasum -a 256 <file>`.
+Anyone can propose an application by pull request. You do not need to ask first.
+
+1. **Release the package file.** In your application project run `autobyteus-app release` (the devkit). It
+   type-checks, packs and writes `dist/<application-id>-<version>.tar.gz`, and prints the file's `sha256` and a
+   listing entry to fill in (`publisher`, `packageUrl`). Publish the `.tar.gz` where AutoByteus can download it
+   without signing in, for example as a release asset of your own repository.
+2. **Open a pull request** that adds your entry to `applications-listing.json` (the entry is described below). In the
+   description, say what the application does, which outside services its backend calls, and where its source is.
 3. **The checks run on the pull request.** `scripts/check-listing.mjs` reads every entry the way AutoByteus does,
-   downloads each package, and proves that its SHA-256 is the entry's, that it holds exactly one application folder named
-   like the application part of the entry's `id`, that it holds only files and folders, and that the versions the entry
-   `requires` are the ones its manifest and backend bundle declare.
-4. **A maintainer merges and runs "Release the listing"** (Actions). It runs the checks again, signs the listing and
+   downloads each package, and proves that its SHA-256 is the entry's, that it holds exactly one application folder
+   named like the application part of the entry's `id`, that it holds only files and folders, and that the versions
+   the entry `requires` are the ones its manifest and backend bundle declare.
+4. **We review its security** (see "What we check before signing"). We may ask questions in the pull request.
+5. **A maintainer merges and runs "Release the listing"** (Actions). It runs the checks again, signs the listing and
    replaces the two assets of the release `listing`: `applications-listing.json` and `applications-listing.json.sig`.
-   Nothing is released by a merge alone.
+   Nothing is released by a merge alone. AutoByteus and autobyteus.com/apps show the new list within minutes.
+
+An update is the same steps with a new version: a new package file and a pull request that changes your entry.
+
+### What we check before signing
+
+An application's backend runs on the user's computer with the user's rights, so we read it before we sign.
+
+- **Publisher:** who publishes it, and that the `id`'s publisher part is theirs.
+- **Package contents:** only the application; no hidden or unused executables, no minified code we cannot match
+  to its source.
+- **What the backend does:** files it reads or writes, programs it starts, nothing outside what the application
+  needs.
+- **Agents and tools:** what its agents may do, and that it asks the user before acting outside the application.
+- **Network calls:** which services it contacts and what it sends; nothing sent without the user knowing.
+- **Secrets:** no keys or passwords in the package; it never collects, stores or passes on the user's logins.
+- **Updates:** each new version gets the same review.
+
+We may decline an application or remove it from the list later.
 
 ## The listing file (frozen across AutoByteus versions)
 
