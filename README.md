@@ -48,7 +48,7 @@ publisher's own repository, and this list points to the released file.
 | `version` | `x.y.z`, the released package. A higher version is offered as an update. |
 | `icon` | `data:image/png`, `svg+xml`, `webp` or `jpeg;base64,…`, at most 65 536 characters. |
 | `translations` | Optional; per language `{ name?, description? }`. |
-| `minimumAutoByteus` | Optional version label, such as `1.5.16-beta.9`, from the SDK compatibility table. It tells users which AutoByteus release to get. It does not replace the contract check. |
+| `minimumAutoByteus` | Optional version label, such as `1.5.16-beta.9`: the oldest AutoByteus that runs this version. It is usually the minimum in the SDK compatibility table for the SDK the application was built with, and stays lower when a newer SDK changes only code bundled into the application and the contracts stay the same. It tells users which AutoByteus release to get. It does not replace the contract check. |
 | `requires` | What the application needs from AutoByteus: today `manifestVersion`, `frontendSdkContractVersion` and `backendDefinitionContractVersion`, each equal to what the package declares. An AutoByteus that does not know a key, or the value, shows the entry as "Needs a newer AutoByteus" and offers no Install. |
 | `packageUrl` | An `https:` URL of the package file, at most 100 MiB. |
 | `sha256` | The package file's SHA-256, lowercase hex. AutoByteus refuses a download that does not match. |
