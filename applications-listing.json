@@ -21,15 +21,15 @@
       "name": "Lead Radar",
       "description": "Finds public posts from people who need a product, scores them as sales leads and drafts replies for you to approve. Nothing is posted or sent.",
       "publisher": "AutoByteus",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgdmlld0JveD0iMCAwIDEyOCAxMjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzRGNDZFNSIvPgogIDxnIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj4KICAgIDxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjQwIiBvcGFjaXR5PSIuNDUiLz4KICAgIDxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjIyIiBvcGFjaXR5PSIuNzUiLz4KICAgIDxwYXRoIGQ9Ik02NCA2NCA5NiAzMiIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI3IiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K",
       "requires": {
         "manifestVersion": "5",
         "frontendSdkContractVersion": "7",
         "backendDefinitionContractVersion": "7"
       },
-      "packageUrl": "https://github.com/AutoByteus/autobyteus-lead-radar/releases/download/v1.2.0/lead-radar-1.2.0.tar.gz",
-      "sha256": "86bbff46a2ef0d50c7f4de1c97fb84bc165fb03070839f604ae26b44086419ea",
+      "packageUrl": "https://github.com/AutoByteus/autobyteus-lead-radar/releases/download/v1.2.1/lead-radar-1.2.1.tar.gz",
+      "sha256": "d963f01ec30e513c32faa5241977117893dc0cb093fab98e42269b9f0e2ae2cf",
       "minimumAutoByteus": "1.5.16-beta.9"
     }
   ]
